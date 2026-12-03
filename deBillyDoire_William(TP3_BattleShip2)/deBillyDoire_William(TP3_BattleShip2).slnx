@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="deBillyDoire_William(TP3_BattleShip2)/deBillyDoire_William(TP3_BattleShip2).vcxproj" />
+</Solution>
